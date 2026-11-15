@@ -1,0 +1,16 @@
+{
+  "name": "trial-evidence-lab",
+  "version": "1.1.0",
+  "description": "Manual-activation clinical-trial appraisal workflow with a sourced knowledge base and a local research ledger. Compares baseline, placebo, sham, and active controls, recomputes statistics, audits misleading framing, and grades design, results, and conclusions separately.",
+  "author": {
+    "name": "Blake Reagan"
+  },
+  "keywords": [
+    "clinical trials",
+    "study appraisal",
+    "statistics",
+    "psychiatry",
+    "psychology",
+    "citation tracing"
+  ]
+}

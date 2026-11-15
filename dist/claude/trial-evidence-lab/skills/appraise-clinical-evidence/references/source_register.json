@@ -1,0 +1,1308 @@
+{
+  "reviewedAt": "2026-11-13",
+  "sources": [
+    {
+      "id": "dpp-primary",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa012512",
+      "alternateUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1370926/",
+      "type": "original report",
+      "locators": [
+        "Abstract",
+        "Methods",
+        "Results: Incidence of Diabetes",
+        "Figure 2/Table 2",
+        "Introduction ref 8"
+      ],
+      "webRefs": [
+        "turn38view0",
+        "turn64search0",
+        "turn64search8",
+        "turn65search0",
+        "turn65search3"
+      ],
+      "access": "PMC initial partial content; subsequent CAPTCHA; publisher search-indexed excerpts; direct publisher opening failed",
+      "title": "Reduction in the Incidence of Type 2 Diabetes with Lifestyle Intervention or Metformin",
+      "evidenceDepth": "PMC initial partial content; subsequent CAPTCHA; publisher search-indexed excerpts; direct publisher opening failed"
+    },
+    {
+      "id": "dpp-pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11832527/",
+      "type": "original abstract/metadata",
+      "webRefs": [
+        "turn37search0",
+        "turn65search1"
+      ],
+      "access": "abstract/metadata",
+      "indexedNamedAuthors": [
+        "William C. Knowler",
+        "Elizabeth Barrett-Connor",
+        "Sarah E. Fowler",
+        "Richard F. Hamman",
+        "John M. Lachin",
+        "Elizabeth A. Walker",
+        "David M. Nathan"
+      ],
+      "title": "Reduction in the Incidence of Type 2 Diabetes with Lifestyle Intervention or Metformin",
+      "evidenceDepth": "abstract/metadata"
+    },
+    {
+      "id": "allhat-primary",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/195626",
+      "type": "original report",
+      "locators": [
+        "Methods lines 244–274",
+        "Table 1",
+        "Table 5",
+        "References no. 18"
+      ],
+      "webRefs": [
+        "turn38view1",
+        "turn50view0",
+        "turn60view0",
+        "turn61view0"
+      ],
+      "access": "full text",
+      "title": "Major Outcomes in High-Risk Hypertensive Patients Randomized to Angiotensin-Converting Enzyme Inhibitor or Calcium Channel Blocker vs Diuretic: The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT)",
+      "evidenceDepth": "full text"
+    },
+    {
+      "id": "allhat-correction-2003",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/195720",
+      "doi": "10.1001/jama.289.2.178a",
+      "publicationDate": "2003-01-08",
+      "type": "correction",
+      "locators": [
+        "Notice and replacement Table 6"
+      ],
+      "webRefs": [
+        "turn59view0"
+      ],
+      "access": "full text",
+      "title": "Correction to: Major Outcomes in High-Risk Hypertensive Patients Randomized to Angiotensin-Converting Enzyme Inhibitor or Calcium Channel Blocker vs Diuretic: The Antihypertensive and Lipid-Lowering Treatment to Prevent Heart Attack Trial (ALLHAT)",
+      "evidenceDepth": "full text"
+    },
+    {
+      "id": "whi-primary",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/195120",
+      "type": "original report",
+      "locators": [
+        "Methods",
+        "Tables 1–4",
+        "Comment",
+        "References no. 10"
+      ],
+      "webRefs": [
+        "turn38view2",
+        "turn39view4",
+        "turn50view1",
+        "turn60view1",
+        "turn60view2"
+      ],
+      "access": "full text",
+      "title": "Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women: Principal Results From the Women's Health Initiative Randomized Controlled Trial",
+      "evidenceDepth": "full text"
+    },
+    {
+      "id": "finnish-dps-primary",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11333990/",
+      "type": "original abstract/metadata",
+      "locators": [
+        "Abstract Methods/Results/Conclusions"
+      ],
+      "webRefs": [
+        "turn61view2",
+        "turn65search6"
+      ],
+      "access": "abstract/metadata",
+      "title": "Prevention of Type 2 Diabetes Mellitus by Changes in Lifestyle among Subjects with Impaired Glucose Tolerance",
+      "evidenceDepth": "abstract/metadata"
+    },
+    {
+      "id": "allhat-design-primary",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8722437/",
+      "type": "original abstract/metadata",
+      "locators": [
+        "Abstract"
+      ],
+      "webRefs": [
+        "turn47view1"
+      ],
+      "access": "abstract/metadata",
+      "title": "Rationale and Design for the Antihypertensive and Lipid Lowering Treatment to Prevent Heart Attack Trial (ALLHAT)",
+      "evidenceDepth": "abstract/metadata"
+    },
+    {
+      "id": "hers-primary",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/187879",
+      "type": "original report",
+      "locators": [
+        "Abstract",
+        "Comment: Effects of Progestin",
+        "References no. 31"
+      ],
+      "webRefs": [
+        "turn43view3",
+        "turn50view2"
+      ],
+      "access": "full text relevant sections",
+      "title": "Randomized Trial of Estrogen Plus Progestin for Secondary Prevention of Coronary Heart Disease in Postmenopausal Women",
+      "evidenceDepth": "full text relevant sections"
+    },
+    {
+      "id": "pepi-primary",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7807658/",
+      "publisherUrl": "https://jamanetwork.com/journals/jama/article-abstract/386103",
+      "type": "original abstract/metadata",
+      "locators": [
+        "Abstract",
+        "Erratum listing"
+      ],
+      "webRefs": [
+        "turn47view2",
+        "turn46search4"
+      ],
+      "access": "abstract/metadata",
+      "title": "Effects of Estrogen or Estrogen/Progestin Regimens on Heart Disease Risk Factors in Postmenopausal Women: The Postmenopausal Estrogen/Progestin Interventions (PEPI) Trial",
+      "evidenceDepth": "abstract/metadata"
+    },
+    {
+      "id": "BP-CATIE",
+      "url": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa051688?articleTools=true",
+      "alternateMetadataUrl": "https://pubmed.ncbi.nlm.nih.gov/16172203/",
+      "webRef": "turn44view0",
+      "inspectedDepth": "full PDF",
+      "locators": [
+        "Abstract",
+        "Statistical Analysis",
+        "Tables 1–3",
+        "Reference 2"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "Effectiveness of Antipsychotic Drugs in Patients with Chronic Schizophrenia",
+      "evidenceDepth": "full PDF"
+    },
+    {
+      "id": "BP-TADS",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/199274",
+      "webRef": "turn69view1",
+      "inspectedDepth": "full HTML",
+      "locators": [
+        "Statistical Methods",
+        "Primary Outcomes",
+        "Limitations",
+        "Conclusion",
+        "Reference 11"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "Fluoxetine, Cognitive-Behavioral Therapy, and Their Combination for Adolescents With Depression: Treatment for Adolescents With Depression Study (TADS) Randomized Controlled Trial",
+      "evidenceDepth": "full HTML"
+    },
+    {
+      "id": "BP-COMBINE",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/202789",
+      "alternateMetadataUrl": "https://pubmed.ncbi.nlm.nih.gov/16670409/",
+      "webRef": "turn66view2",
+      "inspectedDepth": "full HTML",
+      "locators": [
+        "Figure 1 footnote",
+        "Abstract",
+        "Discussion",
+        "Reference 59"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "Combined Pharmacotherapies and Behavioral Interventions for Alcohol Dependence: The COMBINE Study: A Randomized Controlled Trial",
+      "evidenceDepth": "full HTML"
+    },
+    {
+      "id": "BP-MTA",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/205525",
+      "webRef": "turn68view0",
+      "inspectedDepth": "full HTML",
+      "locators": [
+        "Randomization",
+        "Outcome Measures",
+        "Tables 4–5",
+        "Reference 9"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "A 14-Month Randomized Clinical Trial of Treatment Strategies for Attention-Deficit/Hyperactivity Disorder",
+      "evidenceDepth": "full HTML"
+    },
+    {
+      "id": "BP-KANE",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/494368",
+      "alternateMetadataUrl": "https://pubmed.ncbi.nlm.nih.gov/3046553/",
+      "webRef": "turn67search0",
+      "inspectedDepth": "original abstract",
+      "locators": [
+        "Abstract"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "Clozapine for the Treatment-Resistant Schizophrenic: A Double-blind Comparison With Chlorpromazine",
+      "evidenceDepth": "original abstract"
+    },
+    {
+      "id": "BP-EMSLIE",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/497964",
+      "webRef": "turn67view1",
+      "inspectedDepth": "original abstract",
+      "locators": [
+        "Abstract, Results"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "A Double-blind, Randomized, Placebo-Controlled Trial of Fluoxetine in Children and Adolescents With Depression",
+      "evidenceDepth": "original abstract"
+    },
+    {
+      "id": "BP-OMALLEY",
+      "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/215873",
+      "webRef": "turn63view0",
+      "inspectedDepth": "full HTML",
+      "locators": [
+        "Methods",
+        "Tables 3–4",
+        "Reference 8"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "Initial and Maintenance Naltrexone Treatment for Alcohol Dependence Using Primary Care vs Specialty Care: A Nested Sequence of 3 Randomized Trials",
+      "evidenceDepth": "full HTML"
+    },
+    {
+      "id": "BP-GILLBERG",
+      "url": "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/497920",
+      "webRef": "turn69view0",
+      "inspectedDepth": "original abstract",
+      "locators": [
+        "Abstract"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "Long-term Stimulant Treatment of Children With Attention-Deficit Hyperactivity Disorder Symptoms: A Randomized, Double-blind, Placebo-Controlled Trial",
+      "evidenceDepth": "original abstract"
+    },
+    {
+      "id": "BP-VOLPICELLI",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1345133/",
+      "webRef": "turn62view0",
+      "inspectedDepth": "original abstract",
+      "locators": [
+        "Abstract"
+      ],
+      "accessedAt": "2026-11-13",
+      "title": "Naltrexone in the Treatment of Alcohol Dependence",
+      "evidenceDepth": "original abstract"
+    },
+    {
+      "id": "TS-CFR",
+      "title": "21 CFR 314.126: Adequate and well-controlled studies",
+      "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-314/subpart-D/section-314.126",
+      "issuer": "FDA regulation / eCFR",
+      "date_status": "Current text displayed as up to date 2026-11-10",
+      "access_date": "2026-11-13",
+      "inspected_depth": "Full section text",
+      "locators": "(a), (b)(1)-(7), (e)",
+      "claims": "Regulatory scope; recognized controls; adequate assignment, assessment, and analysis",
+      "web_ref": "turn12view0",
+      "evidenceDepth": "Full section text"
+    },
+    {
+      "id": "TS-GUIDANCE",
+      "title": "Clinical Trials Guidance Documents",
+      "url": "https://www.fda.gov/science-research/clinical-trials-and-human-subject-protection/clinical-trials-guidance-documents",
+      "issuer": "FDA",
+      "date_status": "Live index",
+      "access_date": "2026-11-13",
+      "inspected_depth": "Introductory guidance-status text",
+      "locators": "Opening paragraphs",
+      "claims": "Guidance nonbinding except applicable cited law",
+      "web_ref": "turn1search4",
+      "evidenceDepth": "Introductory guidance-status text"
+    },
+    {
+      "id": "TS-E6",
+      "title": "E6(R3) Good Clinical Practice",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-gcp",
+      "issuer": "FDA/ICH",
+      "date_status": "Final FDA guidance, September 2025",
+      "access_date": "2026-11-13",
+      "inspected_depth": "FDA landing-page status and overview",
+      "locators": "Title/status and key updates",
+      "claims": "FDA final status; risk-proportionate quality by design",
+      "web_ref": "turn0search2",
+      "evidenceDepth": "FDA landing-page status and overview"
+    },
+    {
+      "id": "TS-E6A2",
+      "title": "E6(R3) Good Clinical Practice: Annex 2",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e6r3-good-clinical-practice-annex-2",
+      "issuer": "FDA/ICH",
+      "date_status": "FDA page lists draft, December 2024",
+      "access_date": "2026-11-13",
+      "inspected_depth": "FDA landing-page status and overview",
+      "locators": "Title/status and scope",
+      "claims": "FDA draft status; decentralized/pragmatic/RWD scope; not implementation-ready",
+      "web_ref": "turn3view5",
+      "evidenceDepth": "FDA landing-page status and overview"
+    },
+    {
+      "id": "TS-E8",
+      "title": "E8(R1) General Considerations for Clinical Studies",
+      "url": "https://www.fda.gov/media/157560/download",
+      "issuer": "FDA/ICH",
+      "date_status": "Final FDA guidance, April 2022",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; targeted sections inspected",
+      "locators": "Sections 2.2, 3, 5; printed pages 3-8 and design headings",
+      "claims": "Fit for purpose; critical-to-quality factors; clinical objectives and design",
+      "web_ref": "turn12view1",
+      "evidenceDepth": "PDF accessible; targeted sections inspected"
+    },
+    {
+      "id": "TS-E9",
+      "title": "E9 Statistical Principles for Clinical Trials",
+      "url": "https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/FDA/E9-Statistical-Principles-for-Clinical-Trials.pdf",
+      "issuer": "FDA/ICH via HHS",
+      "date_status": "Final FDA guidance, September 1998",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; targeted sections inspected",
+      "locators": "2.3.1-2.3.2; 3.3-3.5; 5.2 headings and randomization text",
+      "claims": "Randomization, masking, configuration, precision and analysis foundations",
+      "web_ref": "turn17view0",
+      "evidenceDepth": "PDF accessible; targeted sections inspected"
+    },
+    {
+      "id": "TS-E9R1",
+      "title": "E9(R1) Estimands and Sensitivity Analysis in Clinical Trials",
+      "url": "https://www.fda.gov/media/148473/download",
+      "issuer": "FDA/ICH",
+      "date_status": "Final FDA guidance, May 2021; ICH Step 4 November 2019",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; targeted sections inspected",
+      "locators": "A.1-A.3, A.5; principal-stratum and sensitivity passages",
+      "claims": "Estimand attributes; intercurrent events; same-estimand sensitivity vs supplementary analysis",
+      "web_ref": "turn4view0",
+      "evidenceDepth": "PDF accessible; targeted sections inspected"
+    },
+    {
+      "id": "TS-E10",
+      "title": "E10 Choice of Control Group and Related Issues in Clinical Trials",
+      "url": "https://www.fda.gov/media/71349/download",
+      "issuer": "FDA/ICH",
+      "date_status": "Final FDA guidance, May 2001",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; control/assay-sensitivity sections inspected",
+      "locators": "1.5; 2; printed pages 9-14",
+      "claims": "Control question and assay sensitivity; three-arm comparison; bias attenuation vs variance",
+      "web_ref": "turn7view0",
+      "evidenceDepth": "PDF accessible; control/assay-sensitivity sections inspected"
+    },
+    {
+      "id": "TS-NI",
+      "title": "Non-Inferiority Clinical Trials to Establish Effectiveness",
+      "url": "https://www.fda.gov/media/78504/download",
+      "issuer": "FDA",
+      "date_status": "Final, November 2016",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; selected margin/constancy sections inspected",
+      "locators": "M1/M2 discussion; constancy; printed pages 9-11, 24, 28-33",
+      "claims": "Margin justification; historical control effect; NI vs superiority",
+      "web_ref": "turn17view5",
+      "evidenceDepth": "PDF accessible; selected margin/constancy sections inspected"
+    },
+    {
+      "id": "TS-ADAPT",
+      "title": "Adaptive Design Clinical Trials for Drugs and Biologics",
+      "url": "https://www.fda.gov/media/78495/download",
+      "issuer": "FDA",
+      "date_status": "Final, December 2019",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; selected design/error/simulation sections inspected",
+      "locators": "III.A-B; VI.A; printed pages 7-8, 18-20",
+      "claims": "Prespecification; Type I error, estimation bias, simulation operating characteristics",
+      "web_ref": "turn7view2",
+      "evidenceDepth": "PDF accessible; selected design/error/simulation sections inspected"
+    },
+    {
+      "id": "TS-MULT",
+      "title": "Multiple Endpoints in Clinical Trials",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/multiple-endpoints-clinical-trials",
+      "issuer": "FDA",
+      "date_status": "Final, October 2022",
+      "access_date": "2026-11-13",
+      "inspected_depth": "Landing page, FDA snapshot, Federal Register explanatory text",
+      "locators": "Overview; endpoint hierarchy snapshot; Federal Register background",
+      "claims": "Multiplicity across endpoint families, doses, times, subgroups",
+      "web_ref": "turn7search0",
+      "evidenceDepth": "Landing page, FDA snapshot, Federal Register explanatory text"
+    },
+    {
+      "id": "TS-COV",
+      "title": "Adjusting for Covariates in Randomized Clinical Trials for Drugs and Biological Products",
+      "url": "https://www.fda.gov/media/148910/download",
+      "issuer": "FDA",
+      "date_status": "Final, May 2023",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; targeted sections inspected",
+      "locators": "II-III; printed pages 2-6",
+      "claims": "Prespecified prognostic adjustment; unadjusted analysis acceptable; nonlinear effect interpretation",
+      "web_ref": "turn17view1",
+      "evidenceDepth": "PDF accessible; targeted sections inspected"
+    },
+    {
+      "id": "TS-EXTERNAL",
+      "title": "Considerations for the Design and Conduct of Externally Controlled Trials for Drug and Biological Products",
+      "url": "https://www.fda.gov/media/164960/download",
+      "issuer": "FDA",
+      "date_status": "Draft, February 2023; FDA page still draft on access date",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; bias and analysis sections inspected",
+      "locators": "III; V; printed pages 5, 13-15",
+      "claims": "Comparator comparability; unmeasured confounding; sensitivity; draft status",
+      "web_ref": "turn17view2",
+      "evidenceDepth": "PDF accessible; bias and analysis sections inspected"
+    },
+    {
+      "id": "TS-ENRICH",
+      "title": "Enrichment Strategies for Clinical Trials to Support Determination of Effectiveness of Human Drugs and Biological Products",
+      "url": "https://www.fda.gov/media/121320/download",
+      "issuer": "FDA",
+      "date_status": "Final, March 2019",
+      "access_date": "2026-11-13",
+      "inspected_depth": "PDF accessible; applicability sections inspected",
+      "locators": "Introduction; description of enriched populations; printed pages 3, 31",
+      "claims": "Enrichment utility and limitations on generalizability",
+      "web_ref": "turn17view3",
+      "evidenceDepth": "PDF accessible; applicability sections inspected"
+    },
+    {
+      "id": "TS-ROB",
+      "title": "Cochrane Handbook Chapter 8: Assessing risk of bias in a randomized trial",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08",
+      "issuer": "Cochrane",
+      "date_status": "Current online handbook retrieved 2026-11-13",
+      "access_date": "2026-11-13",
+      "inspected_depth": "Section 8.3 retrieved",
+      "locators": "8.3.1-8.3.2",
+      "claims": "Allocation concealment distinct from blinding; predictable allocation; chance imbalance",
+      "web_ref": "turn20search0",
+      "evidenceDepth": "Section 8.3 retrieved"
+    },
+    {
+      "id": "TS-CONSORT",
+      "title": "Published versions of SPIRIT 2025 and CONSORT 2025 Statements",
+      "url": "https://www.consort-spirit.org/published-statements",
+      "issuer": "CONSORT-SPIRIT developers",
+      "date_status": "2025 updates",
+      "access_date": "2026-11-13",
+      "inspected_depth": "Official publication list inspected",
+      "locators": "SPIRIT 2025 / CONSORT 2025 entries",
+      "claims": "Current protocol and trial-reporting statements; not certification of design validity",
+      "web_ref": "turn20search3",
+      "evidenceDepth": "Official publication list inspected"
+    },
+    {
+      "id": "TS-BAYES",
+      "title": "Guidance for the Use of Bayesian Statistics in Medical Device Clinical Trials",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-use-bayesian-statistics-medical-device-clinical-trials",
+      "issuer": "FDA",
+      "date_status": "2010 guidance; section retrieved",
+      "access_date": "2026-11-13",
+      "inspected_depth": "Section 4.4 excerpt inspected",
+      "locators": "4.4 Choosing a comparison: controls",
+      "claims": "Concurrent, self, historical controls; regression to mean and confounding",
+      "web_ref": "turn33search5",
+      "evidenceDepth": "Section 4.4 excerpt inspected"
+    },
+    {
+      "id": "TS-SHAM",
+      "title": "Placebo Workshop: Translational Research Domains and Key Questions — meeting summary",
+      "url": "https://www.nimh.nih.gov/news/events/2024/meeting-summary-placebo-workshop-translational-research-domains-and-key-questions",
+      "issuer": "NIMH",
+      "date_status": "2024 workshop summary; expert discussion, not regulatory guidance",
+      "access_date": "2026-11-13",
+      "inspected_depth": "Sham/device sections retrieved",
+      "locators": "Current State of Placebo in Device Trials",
+      "claims": "Sensory matching, residual biological activity, masking issues",
+      "web_ref": "turn33search7",
+      "evidenceDepth": "Sham/device sections retrieved"
+    },
+    {
+      "id": "TS-SHAMFDA",
+      "title": "Clinical Investigations of Devices Indicated for the Treatment of Urinary Incontinence",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-investigations-devices-indicated-treatment-urinary-incontinence-guidance-industry-and-fda",
+      "issuer": "FDA",
+      "date_status": "2011 guidance; disease-specific",
+      "access_date": "2026-11-13",
+      "inspected_depth": "Control/sham passages retrieved",
+      "locators": "Control-group and sham considerations",
+      "claims": "Risk and ethical justification for sham; illustrative only outside this device domain",
+      "web_ref": "turn33search4",
+      "evidenceDepth": "Control/sham passages retrieved"
+    },
+    {
+      "id": "PSY01",
+      "title": "Psychedelic Drugs: Considerations for Clinical Investigations",
+      "issuer": "U.S. FDA, Center for Drug Evaluation and Research",
+      "date": "2026-07",
+      "status": "Final guidance; nonbinding recommendations; finalizes June 2023 draft",
+      "url": "https://www.fda.gov/media/169694/download",
+      "landing_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/psychedelic-drugs-considerations-clinical-investigations",
+      "accessed": "2026-11-13",
+      "depth": "Official indexed landing-page status plus opened PDF; title/introduction and relevant clinical sections inspected, not all pharmaceutical chemistry sections",
+      "locators": [
+        "PDF title pages: July 2026",
+        "Section I, guidance status",
+        "Section III.E.1, Trial Design",
+        "Section III.E.2, Safety Considerations"
+      ],
+      "claims": [
+        "Functional unblinding and expectancy are central design issues",
+        "Alternative controls and central blinded raters discussed",
+        "Drug and psychological intervention contributions require attention",
+        "Durability and repeat dosing matter"
+      ],
+      "web_refs": [
+        "turn2search0",
+        "turn15view0",
+        "turn18view0"
+      ],
+      "limitations": "Initial landing-page open timed out; the official PDF was successfully opened and showed July 2026. Exact regulatory application requires program-specific review.",
+      "evidenceDepth": "Official indexed landing-page status plus opened PDF; title/introduction and relevant clinical sections inspected, not all pharmaceutical chemistry sections"
+    },
+    {
+      "id": "PSY02",
+      "title": "CONSORT-SPI 2018 Explanation and Elaboration: guidance for reporting social and psychological intervention trials",
+      "issuer": "Grant et al.; CONSORT-SPI Group; Trials",
+      "date": "2018-07-31",
+      "status": "Original reporting-guideline explanation; not a risk-of-bias certificate",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066913/",
+      "doi": "10.1186/s13063-018-2735-z",
+      "accessed": "2026-11-13",
+      "depth": "Full-text page opened; checklist, intervention/provider, awareness, and interests sections inspected",
+      "locators": [
+        "Items 5a–5c",
+        "Items 6a–6b",
+        "Item 11b",
+        "Items 25b and 26a"
+      ],
+      "claims": [
+        "Report actual delivery and uptake",
+        "Describe provider assignment, masking, and control differences",
+        "Disclose intervention allegiance and developer involvement"
+      ],
+      "web_refs": [
+        "turn6view1",
+        "turn18view1"
+      ],
+      "evidenceDepth": "Full-text page opened; checklist, intervention/provider, awareness, and interests sections inspected"
+    },
+    {
+      "id": "PSY03",
+      "title": "Support for Clinical Trials at NIMH",
+      "issuer": "National Institute of Mental Health",
+      "date": null,
+      "status": "Official funding and experimental-therapeutics guidance; current indexed page",
+      "url": "https://www.nimh.nih.gov/funding/opportunities-announcements/clinical-trials-foas",
+      "accessed": "2026-11-13",
+      "depth": "Substantial official indexed excerpt",
+      "locators": [
+        "Experimental therapeutics approach",
+        "Clinical Trials Pipeline"
+      ],
+      "claims": [
+        "NIMH-supported intervention development evaluates targets and clinical effects",
+        "Mechanistic and efficacy questions are distinguished"
+      ],
+      "web_refs": [
+        "turn2search3"
+      ],
+      "evidenceDepth": "Substantial official indexed excerpt"
+    },
+    {
+      "id": "PSY04",
+      "title": "NIH Stage Model for Behavioral Intervention Development",
+      "issuer": "National Institute on Aging",
+      "date": null,
+      "status": "Official conceptual model; expressly nonprescriptive",
+      "url": "https://www.nia.nih.gov/research/dbsr/stage-model-behavioral-intervention-development",
+      "accessed": "2026-11-13",
+      "depth": "Extensive official indexed page text; separate open returned 405",
+      "locators": [
+        "NIH Stage Model Overview",
+        "Stages of Intervention Development",
+        "A Few Clarifications and Some Examples"
+      ],
+      "claims": [
+        "Stages distinguish development, efficacy, effectiveness, and implementation",
+        "Model is iterative and fidelity matters"
+      ],
+      "web_refs": [
+        "turn13search1"
+      ],
+      "limitations": "Do not imply successful direct page fetch; relied on indexed official content.",
+      "evidenceDepth": "Extensive official indexed page text; separate open returned 405"
+    },
+    {
+      "id": "PSY05",
+      "title": "Evaluating Models for Partially Clustered Designs",
+      "issuer": "Baldwin, Bauer, Stice, and Rohde; Psychological Methods",
+      "date": "2011-04-25",
+      "status": "Original simulation/methods research",
+      "url": "https://dbauer.web.unc.edu/wp-content/uploads/sites/7494/2014/08/baldwin-et-al-PM-2011.pdf",
+      "doi": "10.1037/a0023464",
+      "accessed": "2026-11-13",
+      "depth": "Author-university-hosted 17-page PDF opened; abstract, introduction, and model sections inspected",
+      "locators": [
+        "Abstract",
+        "Approaches to Modeling Partially Clustered Data",
+        "pp. 149–151"
+      ],
+      "claims": [
+        "Partially clustered designs require appropriate variance structure",
+        "Ignoring clustering can inflate Type I error",
+        "Cluster count and degrees of freedom matter"
+      ],
+      "web_refs": [
+        "turn34view0"
+      ],
+      "limitations": "PMC mirror returned a browser challenge; used author-hosted PDF rather than bypassing it.",
+      "evidenceDepth": "Author-university-hosted 17-page PDF opened; abstract, introduction, and model sections inspected"
+    },
+    {
+      "id": "PSY06",
+      "title": "The consequences of ignoring therapist effects in trials with longitudinal data: A simulation study",
+      "issuer": "Magnusson, Andersson, and Carlbring; Journal of Consulting and Clinical Psychology",
+      "date": "2018-09",
+      "status": "Original simulation research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30138011/",
+      "doi": "10.1037/ccp0000333",
+      "accessed": "2026-11-13",
+      "depth": "PubMed abstract opened; full paper not inspected",
+      "locators": [
+        "Abstract: methods, results, and conclusion"
+      ],
+      "claims": [
+        "Therapist effects on rate of change matter in longitudinal models",
+        "Very few therapists create variance-estimation difficulty"
+      ],
+      "web_refs": [
+        "turn15view3"
+      ],
+      "evidenceDepth": "PubMed abstract opened; full paper not inspected"
+    },
+    {
+      "id": "PSY07",
+      "title": "Analysing controlled trials with baseline and follow up measurements",
+      "issuer": "Vickers and Altman; BMJ",
+      "date": "2001-11-10",
+      "status": "Original statistical methods note",
+      "url": "https://www.bmj.com/content/323/7321/1123",
+      "doi": "10.1136/bmj.323.7321.1123",
+      "accessed": "2026-11-13",
+      "depth": "Extensive indexed methods text; direct open returned 403",
+      "locators": [
+        "Change scores, regression to the mean, and ANCOVA discussion"
+      ],
+      "claims": [
+        "Prespecify baseline/follow-up analysis",
+        "Change scores do not universally resolve baseline imbalance",
+        "ANCOVA is a baseline-adjusted comparison under assumptions"
+      ],
+      "web_refs": [
+        "turn13search2"
+      ],
+      "limitations": "Article uses simplified statements; module retains model-assumption caveats.",
+      "evidenceDepth": "Extensive indexed methods text; direct open returned 403"
+    },
+    {
+      "id": "PSY08",
+      "title": "Patient-Reported Outcome Measures: Use in Medical Product Development to Support Labeling Claims",
+      "issuer": "U.S. FDA",
+      "date": "2009-12",
+      "status": "Final guidance; medical product labeling context",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/patient-reported-outcome-measures-use-medical-product-development-support-labeling-claims",
+      "accessed": "2026-11-13",
+      "depth": "Official indexed landing page and introductory PDF excerpt",
+      "locators": [
+        "Guidance status and introduction"
+      ],
+      "claims": [
+        "PRO instruments can measure benefit or risk",
+        "FDA guidance scope is labeling claims rather than every psychological instrument"
+      ],
+      "web_refs": [
+        "turn13search0",
+        "turn13search4"
+      ],
+      "evidenceDepth": "Official indexed landing page and introductory PDF excerpt"
+    },
+    {
+      "id": "PSY09",
+      "title": "CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomised trials",
+      "issuer": "Junqueira et al.; BMJ",
+      "date": "2023-04-24",
+      "status": "Original reporting guideline; named 2022, published 2023",
+      "url": "https://www.bmj.com/content/381/bmj-2022-073725",
+      "doi": "10.1136/bmj-2022-073725",
+      "accessed": "2026-11-13",
+      "depth": "Extensive indexed article excerpt including terminology and ascertainment",
+      "locators": [
+        "Terminology",
+        "Systematic versus nonsystematic ascertainment",
+        "Table 2"
+      ],
+      "claims": [
+        "Report harms and ascertainment methods fully",
+        "Blanket safe statements can mislead",
+        "Harms require case definitions, metrics, denominators, and timing"
+      ],
+      "web_refs": [
+        "turn13search3"
+      ],
+      "evidenceDepth": "Extensive indexed article excerpt including terminology and ascertainment"
+    },
+    {
+      "id": "PSY10",
+      "title": "Self-blinding citizen science to explore psychedelic microdosing",
+      "issuer": "Szigeti et al.; eLife",
+      "date": "2021-03-02",
+      "status": "Original citizen-science study; methods teaching example, not U.S. regulatory evidence standard",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7925122/",
+      "doi": "10.7554/eLife.62878",
+      "accessed": "2026-11-13",
+      "depth": "Full-text page opened; abstract and study approach inspected",
+      "locators": [
+        "Abstract",
+        "Citizen-science study design"
+      ],
+      "claims": [
+        "Baseline improvements occurred in active and placebo groups",
+        "Within-group significance does not establish a between-group benefit"
+      ],
+      "web_refs": [
+        "turn15view2"
+      ],
+      "limitations": "Not used to generalize efficacy to supervised high-dose clinical treatment.",
+      "evidenceDepth": "Full-text page opened; abstract and study approach inspected"
+    },
+    {
+      "id": "PSY11",
+      "title": "Conducting Research with Participants at Elevated Risk for Suicide: Considerations for Researchers",
+      "issuer": "National Institute of Mental Health",
+      "date": null,
+      "status": "Official research considerations; expressly not enforceable policy",
+      "url": "https://www.nimh.nih.gov/funding/clinical-research/conducting-research-with-participants-at-elevated-risk-for-suicide-considerations-for-researchers",
+      "accessed": "2026-11-13",
+      "depth": "Official page opened; introduction, safety questions, and indexed monitoring sections inspected",
+      "locators": [
+        "Ethical and Participant Safety Questions",
+        "Responding to Suicidal Crises and Clinical Worsening",
+        "End of Study Participation"
+      ],
+      "claims": [
+        "Plans should address crisis response, staff training, monitoring, and after-study transition",
+        "Comparator ethics and inclusion of higher-risk participants need explicit reasoning"
+      ],
+      "web_refs": [
+        "turn6search1",
+        "turn15view4"
+      ],
+      "evidenceDepth": "Official page opened; introduction, safety questions, and indexed monitoring sections inspected"
+    },
+    {
+      "id": "PSY12",
+      "title": "Suicidal Ideation and Behavior: Prospective Assessment of Occurrence in Clinical Trials",
+      "issuer": "U.S. FDA",
+      "date": "2012-08",
+      "status": "DRAFT; official page says not for implementation",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-suicidal-ideation-and-behavior-prospective-assessment-occurrence-clinical-trials",
+      "accessed": "2026-11-13",
+      "depth": "Official landing page opened; status and scope inspected",
+      "locators": [
+        "Status label",
+        "Scope paragraphs"
+      ],
+      "claims": [
+        "Document remains draft on inspected official page",
+        "Prospective assessment scope differs from trial-entry screening decisions"
+      ],
+      "web_refs": [
+        "turn21view3"
+      ],
+      "evidenceDepth": "Official landing page opened; status and scope inspected"
+    },
+    {
+      "id": "PSY13",
+      "title": "NIMH Guidance on Risk-Based Monitoring",
+      "issuer": "National Institute of Mental Health",
+      "date": null,
+      "status": "Official NIMH monitoring guidance, scoped to NIMH-supported research",
+      "url": "https://www.nimh.nih.gov/funding/clinical-research/nimh-guidance-on-risk-based-monitoring",
+      "accessed": "2026-11-13",
+      "depth": "Extensive indexed official page text",
+      "locators": [
+        "Risk definitions",
+        "Monitoring Recommendations Based on Level of Risk"
+      ],
+      "claims": [
+        "Monitoring intensity should follow risk",
+        "PI and IRB responsibilities remain even with additional monitors"
+      ],
+      "web_refs": [
+        "turn6search2"
+      ],
+      "limitations": "Recheck current detailed reporting deadlines before advising an actual study.",
+      "evidenceDepth": "Extensive indexed official page text"
+    },
+    {
+      "id": "PSY14",
+      "title": "CONSORT 2010 statement: extension to randomised crossover trials",
+      "issuer": "Dwan et al.; BMJ",
+      "date": "2019-07-31",
+      "status": "Original reporting extension for simple randomized crossover trials",
+      "url": "https://www.bmj.com/content/366/bmj.l4378",
+      "doi": "10.1136/bmj.l4378",
+      "accessed": "2026-11-13",
+      "depth": "Substantial indexed publisher/PDF/PMC excerpts; direct BMJ fetch forbidden and PMC mirror challenged",
+      "locators": [
+        "Randomized sequence",
+        "Carryover and washout discussion",
+        "Within-participant analysis"
+      ],
+      "claims": [
+        "Crossover requires sequence, period, carryover, washout, and within-person considerations",
+        "Persistent effects undermine a simple crossover interpretation"
+      ],
+      "web_refs": [
+        "turn18search0",
+        "turn18search36",
+        "turn18search8"
+      ],
+      "limitations": "No claim of successful full direct fetch; original synthesis extends the persistence logic to psychological learning.",
+      "evidenceDepth": "Substantial indexed publisher/PDF/PMC excerpts; direct BMJ fetch forbidden and PMC mirror challenged"
+    },
+    {
+      "id": "ST01",
+      "title": "E9(R1) Statistical Principles for Clinical Trials: Addendum: Estimands and Sensitivity Analysis in Clinical Trials",
+      "issuer": "FDA / ICH",
+      "date": "May 2021",
+      "status": "Final FDA guidance; nonbinding recommendations",
+      "url": "https://www.fda.gov/media/148473/download",
+      "alternate_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/e9r1-statistical-principles-clinical-trials-addendum-estimands-and-sensitivity-analysis-clinical",
+      "inspected_depth": "Final landing page and selected PDF sections inspected",
+      "locator": "A.2–A.5, especially A.3.3 and A.5.2",
+      "supports": "Estimand/estimator distinction; intercurrent events; sensitivity analyses target same estimand; missing outcomes depend on estimand",
+      "web_ref": "turn22view1",
+      "limits": "Search also returned older draft /media/108698; that draft was excluded.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Final landing page and selected PDF sections inspected"
+    },
+    {
+      "id": "ST02",
+      "title": "Cochrane Handbook Chapter 6: Choosing effect measures and computing estimates of effect",
+      "issuer": "Cochrane",
+      "date": "August 2023; handbook 6.5 (2024)",
+      "status": "Methodological handbook",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06",
+      "alternate_url": null,
+      "inspected_depth": "Full page retrieved; relevant sections examined",
+      "locator": "6.1, 6.4, 6.7–6.8",
+      "supports": "Effect metrics; binary, continuous, count, rate, survival distinctions; appropriate uncertainty",
+      "web_ref": "turn19view3",
+      "limits": "Examples and calculations in this module are original, not copied from the handbook.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Full page retrieved; relevant sections examined"
+    },
+    {
+      "id": "ST03",
+      "title": "Principles of Epidemiology: Lesson 3, Section 5—Measures of Association",
+      "issuer": "CDC",
+      "date": "Archived teaching page; original date not established in retrieved page",
+      "status": "Archived official educational material",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section5.html",
+      "alternate_url": null,
+      "inspected_depth": "Substantial search-rendered page excerpts inspected",
+      "locator": "Risk ratio; rate ratio; odds ratio sections",
+      "supports": "Risk/rate/odds definitions and case-control denominator limitations",
+      "web_ref": "turn23search0",
+      "limits": "Archived page, not a current regulatory requirement.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Substantial search-rendered page excerpts inspected"
+    },
+    {
+      "id": "ST04",
+      "title": "Cochrane Handbook Chapter 15: Interpreting results and drawing conclusions",
+      "issuer": "Cochrane",
+      "date": "August 2023; handbook 6.5 (2024)",
+      "status": "Methodological handbook",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15",
+      "alternate_url": null,
+      "inspected_depth": "Full page retrieved; relevant sections examined",
+      "locator": "15.3; 15.4.2–15.4.4.5",
+      "supports": "NNT context and CI discontinuity; distinction between precision and overall certainty",
+      "web_ref": "turn19view5",
+      "limits": "Synthetic NNT examples independently calculated.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Full page retrieved; relevant sections examined"
+    },
+    {
+      "id": "ST05",
+      "title": "Cochrane Handbook Chapter 10: Analysing data and undertaking meta-analyses",
+      "issuer": "Cochrane",
+      "date": "Current page retrieved 2026-11-13; cite its displayed version when reused",
+      "status": "Methodological handbook",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10",
+      "alternate_url": null,
+      "inspected_depth": "Full page retrieved; selected sections inspected",
+      "locator": "10.3–10.4, 10.10–10.14",
+      "supports": "Heterogeneity, prediction intervals, effect-metric choices, missing-data and sensitivity reasoning",
+      "web_ref": "turn19view4",
+      "limits": "No claim that random-effects pooling eliminates bias; no copied numerical example.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Full page retrieved; selected sections inspected"
+    },
+    {
+      "id": "ST06",
+      "title": "A Look at the Rule of Three",
+      "issuer": "Jovanovic BD and Levy PS / The American Statistician",
+      "date": "1997 (later online date 2012)",
+      "status": "Original methodological article",
+      "url": "https://doi.org/10.1080/00031305.1997.10473947",
+      "alternate_url": null,
+      "inspected_depth": "Publisher abstract retrieved through search",
+      "locator": "Abstract",
+      "supports": "Approximate 3/n bound for zero independent binomial events",
+      "web_ref": "turn26search5",
+      "limits": "Full article not retrieved; exact formula and n=100 calculation derived independently.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Publisher abstract retrieved through search"
+    },
+    {
+      "id": "ST07",
+      "title": "NIST/SEMATECH e-Handbook: Measures of Location",
+      "issuer": "NIST",
+      "date": "Undated page; accessed 2026-11-13",
+      "status": "Official methodological reference",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda351.htm",
+      "alternate_url": null,
+      "inspected_depth": "Substantial search-rendered page text inspected",
+      "locator": "Definitions of location; why different measures",
+      "supports": "Mean, median, mode and sensitivity to distributions",
+      "web_ref": "turn26search7",
+      "limits": "No distribution simulations or examples copied.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Substantial search-rendered page text inspected"
+    },
+    {
+      "id": "ST08",
+      "title": "NIST/SEMATECH e-Handbook: Measures of Scale",
+      "issuer": "NIST",
+      "date": "Undated page; accessed 2026-11-13",
+      "status": "Official methodological reference",
+      "url": "https://itl.nist.gov/div898/handbook/eda/section3/eda356.htm",
+      "alternate_url": null,
+      "inspected_depth": "Substantial search-rendered page text inspected",
+      "locator": "Definitions of variability",
+      "supports": "SD, IQR, and distribution-aware spread",
+      "web_ref": "turn23search2",
+      "limits": "Source concerns general statistics, not clinical regulatory standards.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Substantial search-rendered page text inspected"
+    },
+    {
+      "id": "ST09",
+      "title": "Statistical Techniques, Section 8",
+      "issuer": "NIST",
+      "date": "2019-05-06 document in 2019-05-13 path",
+      "status": "Official methodological reference",
+      "url": "https://www.nist.gov/system/files/documents/2019/05/13/section-8-statistics-techniques-20190506.pdf",
+      "alternate_url": null,
+      "inspected_depth": "Search-rendered PDF excerpt inspected",
+      "locator": "Introduction and 8.1",
+      "supports": "Mean/SD and independence conditions for elementary summaries",
+      "web_ref": "turn23search5",
+      "limits": "SE distinction is elementary mathematical synthesis; source is metrology guidance.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Search-rendered PDF excerpt inspected"
+    },
+    {
+      "id": "ST10",
+      "title": "Adjusting for Covariates in Randomized Clinical Trials for Drugs and Biological Products",
+      "issuer": "FDA",
+      "date": "May 2023",
+      "status": "Final FDA guidance; nonbinding recommendations",
+      "url": "https://www.fda.gov/media/148910/download",
+      "alternate_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/adjusting-covariates-randomized-clinical-trials-drugs-and-biological-products",
+      "inspected_depth": "Landing page and PDF content inspected",
+      "locator": "Introduction and recommendations",
+      "supports": "Baseline prognostic covariates improve efficiency; scope excludes observational confounding adjustment",
+      "web_ref": "turn16view1",
+      "limits": "Do not confuse retrieved older continuous-outcome draft with the 2023 final.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Landing page and PDF content inspected"
+    },
+    {
+      "id": "ST11",
+      "title": "Analysing controlled trials with baseline and follow up measurements",
+      "issuer": "Vickers AJ and Altman DG / BMJ",
+      "date": "10 November 2001",
+      "status": "Original methodological article",
+      "url": "https://doi.org/10.1136/bmj.323.7321.1123",
+      "alternate_url": "https://pubmed.ncbi.nlm.nih.gov/11701584/",
+      "inspected_depth": "Search-rendered original BMJ/PMC excerpts; full text access blocked by 403/CAPTCHA",
+      "locator": "Comparison of follow-up, changes, and ANCOVA",
+      "supports": "ANCOVA efficiency and interpretation of baseline/follow-up trial analysis",
+      "web_ref": "turn14search4",
+      "limits": "Full-text verification remains incomplete; model explanation and synthetic example are original.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Search-rendered original BMJ/PMC excerpts; full text access blocked by 403/CAPTCHA"
+    },
+    {
+      "id": "ST12",
+      "title": "The use of percentage change from baseline as an outcome in a controlled trial is statistically inefficient: a simulation study",
+      "issuer": "Vickers AJ / BMC Medical Research Methodology",
+      "date": "2001",
+      "status": "Original simulation study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11459516/",
+      "alternate_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC34605/",
+      "inspected_depth": "Search-rendered abstract/excerpts; PMC open met CAPTCHA",
+      "locator": "Abstract",
+      "supports": "Comparison of percentage change with follow-up, change-score, and ANCOVA analyses",
+      "web_ref": "turn14search16",
+      "limits": "No numerical simulation findings copied; full text not independently inspected.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Search-rendered abstract/excerpts; PMC open met CAPTCHA"
+    },
+    {
+      "id": "ST13",
+      "title": "Cochrane Handbook Chapter 23: Including variants on randomized trials",
+      "issuer": "Cochrane",
+      "date": "October 2019; handbook 6.5 (2024)",
+      "status": "Methodological handbook",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-23",
+      "alternate_url": null,
+      "inspected_depth": "Full page retrieved; 23.1–23.3 examined",
+      "locator": "23.1–23.3",
+      "supports": "Clustering, crossover, carryover, unit of analysis, shared comparator dependence",
+      "web_ref": "turn22view0",
+      "limits": "Design-effect example is original.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Full page retrieved; 23.1–23.3 examined"
+    },
+    {
+      "id": "ST14",
+      "title": "Multiple Endpoints in Clinical Trials",
+      "issuer": "FDA",
+      "date": "October 2022",
+      "status": "Final FDA guidance; nonbinding recommendations",
+      "url": "https://www.fda.gov/media/162416/download",
+      "alternate_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/multiple-endpoints-clinical-trials",
+      "inspected_depth": "Landing page and selected final PDF sections inspected",
+      "locator": "II–V and appendix",
+      "supports": "Multiplicity, endpoint hierarchy, and error control",
+      "web_ref": "turn22view2",
+      "limits": "20-test example independently derived under independence; not a reported empirical trial.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Landing page and selected final PDF sections inspected"
+    },
+    {
+      "id": "ST15",
+      "title": "The Difference Between Significant and Not Significant is not Itself Statistically Significant",
+      "issuer": "Gelman A and Stern H / The American Statistician",
+      "date": "2006",
+      "status": "Original methodological article; author-hosted PDF",
+      "url": "https://sites.stat.columbia.edu/gelman/research/published/signif4.pdf",
+      "alternate_url": "https://doi.org/10.1198/000313006X152649",
+      "inspected_depth": "Author-hosted article text retrieved and introductory examples examined",
+      "locator": "Introduction and section 2",
+      "supports": "Threshold differences do not establish differences between effects",
+      "web_ref": "turn16view6",
+      "limits": "No original numerical examples reproduced.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Author-hosted article text retrieved and introductory examples examined"
+    },
+    {
+      "id": "ST16",
+      "title": "ASA Releases Statement on Statistical Significance and P-Values",
+      "issuer": "American Statistical Association",
+      "date": "7 March 2016",
+      "status": "Official association statement summary",
+      "url": "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
+      "alternate_url": null,
+      "inspected_depth": "Entire short release retrieved; six principles inspected",
+      "locator": "Six principles, lines 15–29",
+      "supports": "P-values do not give hypothesis probability, effect size, or clinical importance; full reporting matters",
+      "web_ref": "turn35view0",
+      "limits": "Reference is the official release reproducing principles, not the full journal commentary.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Entire short release retrieved; six principles inspected"
+    },
+    {
+      "id": "ST17",
+      "title": "Absence of evidence is not evidence of absence",
+      "issuer": "Altman DG and Bland JM / BMJ",
+      "date": "19 August 1995",
+      "status": "Original methodological note",
+      "url": "https://www.bmj.com/content/311/7003/485.full.pdf%2Bhtml",
+      "alternate_url": "https://pubmed.ncbi.nlm.nih.gov/7647644/",
+      "inspected_depth": "Substantial search-rendered original note and PubMed abstract inspected",
+      "locator": "Main text",
+      "supports": "Nonsignificance is not proof of no difference; quantify uncertainty",
+      "web_ref": "turn26search1",
+      "limits": "Do not convert the title into a claim that precise null results never supply evidence against meaningful effects.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Substantial search-rendered original note and PubMed abstract inspected"
+    },
+    {
+      "id": "ST18",
+      "title": "The Abuse of Power: The Pervasive Fallacy of Power Calculations for Data Analysis",
+      "issuer": "Hoenig JM and Heisey DM / The American Statistician",
+      "date": "February 2001",
+      "status": "Original methodological article; hosted copy",
+      "url": "https://doi.org/10.1198/000313001300339897",
+      "alternate_url": "https://dirnagl.com/wp-content/uploads/2014/07/hoenig-heisey-the-abuse-of-power2001.pdf",
+      "inspected_depth": "Full original PDF text retrieved from hosted copy after publisher 403",
+      "locator": "2.1 Observed Power; discussion",
+      "supports": "Observed post hoc power is an inappropriate interpretation of completed tests; intervals and justified hypotheses are preferable",
+      "web_ref": "turn35view1",
+      "limits": "Official publisher access failed; original article PDF was inspected on a third-party academic site.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Full original PDF text retrieved from hosted copy after publisher 403"
+    },
+    {
+      "id": "ST19",
+      "title": "Clinician-Reported Outcome Assessments of Treatment Benefit: Report of the ISPOR Clinical Outcome Assessment Emerging Good Practices Task Force",
+      "issuer": "Powers JH III et al. / Value in Health",
+      "date": "January 2017",
+      "status": "Original methodological task-force report; author manuscript hosted by FDA",
+      "url": "https://www.fda.gov/media/116285/download",
+      "alternate_url": "https://doi.org/10.1016/j.jval.2016.11.005",
+      "inspected_depth": "Original manuscript retrieved; measurement practice 7 text inspected",
+      "locator": "Good Measurement Practice 7",
+      "supports": "Meaningful individual change, between-group differences, and context of use",
+      "web_ref": "turn35view4",
+      "limits": "FDA hosting does not make this journal article FDA guidance.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Original manuscript retrieved; measurement practice 7 text inspected"
+    },
+    {
+      "id": "ST20",
+      "title": "Patient-Focused Drug Development: Incorporating Clinical Outcome Assessments Into Endpoints for Regulatory Decision-Making",
+      "issuer": "FDA",
+      "date": "April 2023",
+      "status": "Draft; not for implementation as retrieved 2026-11-13",
+      "url": "https://www.fda.gov/media/166830/download",
+      "alternate_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/patient-focused-drug-development-incorporating-clinical-outcome-assessments-endpoints-regulatory",
+      "inspected_depth": "Landing status and original draft PDF text inspected",
+      "locator": "Meaningful score differences and interpretation sections",
+      "supports": "Patient-centered meaningfulness and threshold assumptions",
+      "web_ref": "turn35view3",
+      "limits": "Explicitly draft; recheck current status before reliance.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Landing status and original draft PDF text inspected"
+    },
+    {
+      "id": "ST21",
+      "title": "Use of Bayesian Methodology in Clinical Trials of Drug and Biological Products",
+      "issuer": "FDA",
+      "date": "January 2026",
+      "status": "Draft; not for implementation as retrieved 2026-11-13",
+      "url": "https://www.fda.gov/media/190505/download",
+      "alternate_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-bayesian-methodology-clinical-trials-drug-and-biological-products",
+      "inspected_depth": "Landing page and selected draft PDF sections inspected",
+      "locator": "IV–VI, especially V priors and sensitivity",
+      "supports": "Prespecified priors, operating characteristics, prior-data conflict, sensitivity, borrowing",
+      "web_ref": "turn22view3",
+      "limits": "Not final guidance; methodological analysis should not assert regulatory authorization.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Landing page and selected draft PDF sections inspected"
+    },
+    {
+      "id": "ST22",
+      "title": "Adaptive Design Clinical Trials for Drugs and Biologics",
+      "issuer": "FDA",
+      "date": "December 2019",
+      "status": "Final FDA guidance; nonbinding recommendations",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/adaptive-design-clinical-trials-drugs-and-biologics-guidance-industry",
+      "alternate_url": null,
+      "inspected_depth": "Official landing page and search-rendered summary inspected",
+      "locator": "Scope and principles of design/conduct/reporting",
+      "supports": "Adaptive designs require appropriate design and analysis, including simulation for complex designs",
+      "web_ref": "turn35view5",
+      "limits": "Detailed design-specific evaluation requires reading full current guidance and trial protocol.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Official landing page and search-rendered summary inspected"
+    },
+    {
+      "id": "ST23",
+      "title": "Cochrane Handbook Chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis",
+      "issuer": "Cochrane",
+      "date": "August 2024; handbook 6.5 (2024)",
+      "status": "Methodological handbook",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13",
+      "alternate_url": null,
+      "inspected_depth": "Full page retrieved; key sections and asymmetry guidance inspected",
+      "locator": "13.2–13.3.5",
+      "supports": "Missing results, registry/protocol comparisons, multiple causes of funnel asymmetry, ten-study rule of thumb",
+      "web_ref": "turn16view7",
+      "limits": "No ROB-ME questions or scoring algorithm reproduced; checklist is original.",
+      "accessed": "2026-11-13",
+      "evidenceDepth": "Full page retrieved; key sections and asymmetry guidance inspected"
+    },
+    {
+      "id": "EA01",
+      "title": "CONSORT–SPIRIT official reporting standards",
+      "url": "https://www.consort-spirit.org/",
+      "evidenceDepth": "Official site scope, current 2025 versions",
+      "accessDate": "2026-11-13"
+    },
+    {
+      "id": "EA02",
+      "title": "Cochrane About RoB 2",
+      "url": "https://www.cochrane.org/learn/courses-and-resources/cochrane-methodology/risk-bias/about-risk-bias-2-rob-2",
+      "evidenceDepth": "Official methods page; design variants",
+      "accessDate": "2026-11-13"
+    },
+    {
+      "id": "EA03",
+      "title": "ROBINS-I V2",
+      "url": "https://www.riskofbias.info/welcome/robins-i-v2",
+      "evidenceDepth": "Official page; November 2025 version remains draft",
+      "accessDate": "2026-11-13"
+    },
+    {
+      "id": "EA04",
+      "title": "Cochrane Handbook chapter 14",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14",
+      "evidenceDepth": "Official chapter, certainty domains",
+      "accessDate": "2026-11-13"
+    },
+    {
+      "id": "API-CTG",
+      "title": "ClinicalTrials.gov API",
+      "url": "https://clinicaltrials.gov/data-api/api",
+      "evidenceDepth": "Official API documentation and live query",
+      "accessDate": "2026-11-13"
+    },
+    {
+      "id": "API-NLM",
+      "title": "ClinicalTrials.gov screen scraping guidance",
+      "url": "https://www.nlm.nih.gov/pubs/techbull/ja25/ja25_clinical_trials_screen-scraping.html",
+      "evidenceDepth": "Official NLM technical bulletin",
+      "accessDate": "2026-11-13"
+    },
+    {
+      "id": "API-NCBI",
+      "title": "NCBI E-utilities reference",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK25499/",
+      "evidenceDepth": "Official API documentation and live queries",
+      "accessDate": "2026-11-13"
+    },
+    {
+      "id": "API-CITE",
+      "title": "NCBI citation and cited-by services",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/cites-citedby/",
+      "evidenceDepth": "Official indexed citation documentation and live references/cited-by checks",
+      "accessDate": "2026-11-13"
+    }
+  ]
+}
