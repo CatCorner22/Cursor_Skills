@@ -31,7 +31,7 @@ Copied 2026-08-25T10:16:01Z from this Cloud Agent environment so plugin updates 
 
 ### Process improvement pack, 2026-11-30
 
-Vendored `skill/process-improvement-master/` from https://github.com/CatCorner22/process-improvement-master at `2cf85326981e6b455c0f527661da88439d6266fd` (committed 2026-11-30 15:11 ET). Editions, evals, and the edition builder stayed upstream. `SOURCES.md` was copied into the skill directory so the credit file travels with `load-all.sh`. Two library patches: `disable-model-invocation: true`, and two sentences under "When to use" that send a person's own work tempo to `ooda-lean-loop` and an AI answer-quality gate to `ai-transfer`. The description and the calculator are unchanged. The source repo has no LICENSE file.
+Vendored `skill/process-improvement-master/` from https://github.com/CatCorner22/process-improvement-master at `2cf85326981e6b455c0f527661da88439d6266fd` (committed 2026-11-30 15:11 ET). Editions, evals, and the edition builder stayed upstream. `SOURCES.md` was copied into the skill directory so the credit file travels with `load-all.sh`. Library patches: `disable-model-invocation: true`, and two sentences under "When to use" that send a person's own work tempo to `ooda-lean-loop` and an AI answer-quality gate to `ai-transfer`. The description is unchanged. Two calculator fixes, both against the skill's own rules: `run_rules` treats a sigma of 0 as a real estimate, so a mean shift off a zero-variation baseline is a signal; `gage_attribute` accepts a gauge only when within-appraiser agreement and agreement with the standard are both at least 90%. The source repo has no LICENSE file.
 
 **Inventory as of 2026-11-12:** 201 `SKILL.md` across 22 packs — includes kimi 8 (see README packs table for full breakdown).
 

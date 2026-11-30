@@ -83,7 +83,8 @@ def run_rules(data, center, sd=None):
     n = len(data)
     side = [0 if x == center else (1 if x > center else -1) for x in data]
     for i in range(n):
-        if sd and abs(data[i] - center) > 3 * sd:
+        # sd of 0 is a real estimate (no variation), not an omitted one. Any departure is a signal.
+        if sd is not None and abs(data[i] - center) > 3 * sd:
             sig.append({"rule": "1 point beyond 3 sigma", "at": i + 1})
         if i >= 7 and side[i] != 0 and all(s == side[i] for s in side[i - 7:i + 1]):
             sig.append({"rule": "8 in a row on one side (shift)", "at": i + 1})
@@ -91,11 +92,11 @@ def run_rules(data, center, sd=None):
             w = data[i - 5:i + 1]
             if all(b > a for a, b in zip(w, w[1:])) or all(b < a for a, b in zip(w, w[1:])):
                 sig.append({"rule": "6 in a row rising or falling (trend)", "at": i + 1})
-        if sd and i >= 2:
+        if sd is not None and i >= 2:
             for s in (1, -1):
                 if sum(1 for x in data[i - 2:i + 1] if s * (x - center) > 2 * sd) >= 2 and s * (data[i] - center) > 2 * sd:
                     sig.append({"rule": "2 of 3 beyond 2 sigma", "at": i + 1})
-        if sd and i >= 4:
+        if sd is not None and i >= 4:
             for s in (1, -1):
                 if sum(1 for x in data[i - 4:i + 1] if s * (x - center) > sd) >= 4 and s * (data[i] - center) > sd:
                     sig.append({"rule": "4 of 5 beyond 1 sigma", "at": i + 1})
@@ -263,9 +264,10 @@ def npv(rate, investment, cashflows):
 
 
 def gage_attribute(agree_within, agree_with_standard, total):
-    return {"repeatability": agree_within / total, "accuracy_vs_standard": agree_with_standard / total,
-            "acceptable": agree_with_standard / total >= 0.9,
-            "note": "rule of thumb: 90%+ agreement; below that, fix the operational definition before collecting data"}
+    repeatability, accuracy = agree_within / total, agree_with_standard / total
+    return {"repeatability": repeatability, "accuracy_vs_standard": accuracy,
+            "acceptable": repeatability >= 0.9 and accuracy >= 0.9,
+            "note": "rule of thumb: both within-appraiser agreement and agreement with the standard must be 90% or better; below that, fix the operational definition before collecting data"}
 
 
 def build():
