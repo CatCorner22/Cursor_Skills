@@ -126,6 +126,13 @@
     }
 ,
     {
+      "name": "process-improvement-master",
+      "source": "./plugins/process-improvement-master",
+      "skills": "skills",
+      "description": "Lean, Six Sigma, TPS, and industrial engineering for a repeating process. Skill is manual."
+    }
+,
+    {
       "name": "projects",
       "source": "./plugins/projects",
       "skills": "skills",
