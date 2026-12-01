@@ -25,6 +25,13 @@ Copied 2026-08-25T10:16:01Z from this Cloud Agent environment so plugin updates 
 | Plaud (authored here, 8) | `skills/plaud/` | **Not vendored** — Plaud Note recorder workflows: capture, transcription, summaries, Ask Plaud, AutoFlow, lecture notes, export | n/a | n/a |
 | AI Transfer (authored here, 53) | `skills/ai-transfer/` | **Not vendored** — 45 loadable techniques (catalog #1–50, five merges) + 7 routers + primer; runtime `scripts/ai_plugin_bundle.py` (100 plugins). See `docs/AI-TRANSFER-SKILLS.md`; generator `scripts/generate-ai-transfer-skills.py` | n/a | n/a |
 | Kimi / Moonshot (authored here, 8) | `skills/kimi/` | **Not vendored** — platform-native skills for Kimi Open Platform API and Kimi Code CLI; packaged per skill as `dist/kimi/*.zip` via `scripts/package-kimi-skills.sh`. Docs: https://platform.kimi.ai/docs/llms.txt , https://www.kimi.com/code/docs/en/kimi-code-cli/customization/skills.html | n/a | n/a |
+| Process improvement (vendored, 1) | `skills/process-improvement-master/` | https://github.com/CatCorner22/process-improvement-master (`skill/process-improvement-master/`) | `2cf85326981e6b455c0f527661da88439d6266fd` | skill files match that commit's blob sizes; no LICENSE file upstream |
+
+**Inventory as of 2026-11-30:** 203 `SKILL.md` across 23 packs — adds `process-improvement-master` (1).
+
+### Process improvement pack, 2026-11-30
+
+Vendored `skill/process-improvement-master/` from https://github.com/CatCorner22/process-improvement-master at `2cf85326981e6b455c0f527661da88439d6266fd` (committed 2026-11-30 15:11 ET). Editions, evals, and the edition builder stayed upstream. `SOURCES.md` was copied into the skill directory so the credit file travels with `load-all.sh`. Library patches: `disable-model-invocation: true`, and two sentences under "When to use" that send a person's own work tempo to `ooda-lean-loop` and an AI answer-quality gate to `ai-transfer`. The description is unchanged. Two calculator fixes, both against the skill's own rules: `run_rules` treats a sigma of 0 as a real estimate, so a mean shift off a zero-variation baseline is a signal; `gage_attribute` accepts a gauge only when within-appraiser agreement and agreement with the standard are both at least 90%. The source repo has no LICENSE file.
 
 **Inventory as of 2026-11-12:** 201 `SKILL.md` across 22 packs — includes kimi 8 (see README packs table for full breakdown).
 

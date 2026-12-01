@@ -6,13 +6,13 @@ Regenerate with `python3 scripts/apply-activation-policy.py --catalog-only`.
 ## Activation policy
 
 - **Always on (1):** `proactive-agency` — `metadata.sessionStart: true`. Injected every session so the agent does the work instead of describing it.
-- **Manual (193):** every other Cursor skill. Frontmatter `disable-model-invocation: true`. The model will not auto-invoke these; mention the skill by name, attach it, or ask for that capability explicitly.
-- **Cursor plugin packs (22):** installed wrappers. They do not run themselves. Enabling a pack only makes its skills *available*; those skills stay manual except `proactive-agency`.
+- **Manual (194):** every other Cursor skill. Frontmatter `disable-model-invocation: true`. The model will not auto-invoke these; mention the skill by name, attach it, or ask for that capability explicitly.
+- **Cursor plugin packs (23):** installed wrappers. They do not run themselves. Enabling a pack only makes its skills *available*; those skills stay manual except `proactive-agency`.
 - **Python runtime plugins (100):** a separate pipeline in `scripts/ai_plugin_bundle.py`. Not Cursor skills. Default tier considers catalog #1–50 plus orchestrator utilities; security scanners and the rest stay off unless you pass `--enable-all` or `enabled_plugins`.
 
 How to invoke a manual skill: say the skill name (`` `nextjs` ``), ask for the job it covers, or attach the `SKILL.md` in Cursor.
 
-**Counts:** 202 Cursor skills, 22 plugin packs, 100 runtime plugins.
+**Counts:** 203 Cursor skills, 23 plugin packs, 100 runtime plugins.
 
 ### Activation anomalies
 
@@ -48,6 +48,7 @@ Each pack is a Cursor plugin under `plugins/<pack>/` (and `~/.cursor/plugins/loc
 | `microsoft365` (7) — Microsoft 365 | Word, Excel, PowerPoint, Outlook, Teams, OneDrive. | Mention when producing or organizing Office documents or mail. | Installed wrapper — skills inside are Manual |
 | `plaud` (8) — Plaud recorder | Capture, transcription, summaries, Ask Plaud, AutoFlow, lecture notes, export. | Mention when working with Plaud recordings or notes. | Installed wrapper — skills inside are Manual |
 | `playwright` (3) — Playwright (general) | Browser automation, component testing, and trace inspection outside Adobe. | Mention for Playwright tests that are not Adobe App Builder E2E. | Installed wrapper — skills inside are Manual |
+| `process-improvement-master` (1) — Process improvement | Lean, Six Sigma, the Toyota Production System, and industrial engineering, with a bundled calculator. | Mention when cutting waste, defects, delay, or variation, or when running DMAIC, A3, kaizen, or a value-stream map. | Installed wrapper — skills inside are Manual |
 | `projects` (1) — Project reference | Character/project bibles — not capability skills. | Mention when you need a loaded project reference (currently nyx). | Installed wrapper — skills inside are Manual |
 | `prompt-optimizer` (1) — Prompt text | Author and optimize prompts: layering, few-shot, eval slices. | Mention when the work is the prompt itself, not the app around it. | Installed wrapper — skills inside are Manual |
 | `pydantic-ai` (1) — Pydantic AI | Typed Python agents: dependencies, tools, streaming outputs. | Mention when building agents with pydantic-ai, not LangChain. | Installed wrapper — skills inside are Manual |
@@ -338,6 +339,14 @@ Browser automation, component testing, and trace inspection outside Adobe. Menti
 | `playwright-cli` | Automate browser interactions, test web pages and work with Playwright tests — the general-purpose Playwright skill for this repo (web apps, Next.js, any non-Adobe project) | Scope boundary: for browser-based E2E tests of an Adobe App Builder ExC Shell SPA or AEM extension use `appbuilder-e2e-testing`; for running headless Chrome inside Vercel Sandbox microVMs (agent-browser, scheduled scraping) use `vercel-sandbox`. This skill owns local and CI Playwright usage everywhere else. | Manual |
 | `playwright-component-testing` | Set up component testing with Playwright using a story gallery — scaffold stories and a gallery dev page driven by the built-in mount fixture, no dedicated component-testing runtime | Use when asked to test React or Vue components in isolation with Playwright, or to migrate off @playwright/experimental-ct-react / -vue. Scope boundary — Playwright-based component testing only; for Jest + React Testing Library component tests in an Adobe App Builder project use `appbuilder-testing` instead. | Manual |
 | `playwright-trace` | Inspect Playwright trace files from the command line — list actions, view requests, console, errors, snapshots and screenshots | Mention this skill by name when you need it. | Manual |
+
+### `process-improvement-master` — Process improvement
+
+Lean, Six Sigma, the Toyota Production System, and industrial engineering, with a bundled calculator. Mention when cutting waste, defects, delay, or variation, or when running DMAIC, A3, kaizen, or a value-stream map.
+
+| Skill | What it is for | When to use | Activation |
+|---|---|---|---|
+| `process-improvement-master` | Diagnoses and improves any process with Lean, Six Sigma, the Toyota Production System, and industrial engineering. Picks the right method for the problem, measures a baseline, finds the verified root cause, designs and pilots the fix, and writes the control plan that holds the gain. Covers office and service work (clinics, compliance, finance), software and AI-agent workflows, and manufacturing. Computes takt time, DPMO and sigma level, rolled throughput yield, Cp/Cpk, control limits, OEE, queue waits, sample sizes, line balance, kanban, and NPV with bundled calculators | Use when the user wants to cut waste, delay, defects, rework, cost, or variation; map a process; run a kaizen, A3, DMAIC, or 5S; size staff or inventory; or read a control chart. Triggers: process improvement, lean, six sigma, DMAIC, kaizen, A3, value stream map, waste, bottleneck, cycle time, lead time, takt, root cause, 5 whys, fishbone, control chart, SPC, Cpk, DPMO, OEE, standard work, 5S, SMED, kanban, queueing, Toyota, TPS. | Manual |
 
 ### `projects` — Project reference
 

@@ -75,6 +75,7 @@ pack_description() {
     microsoft365) printf '%s' "Microsoft 365: Word, Excel, PowerPoint, Outlook, Teams, OneDrive. Skills are manual." ;;
     plaud) printf '%s' "Plaud recorder: capture, transcription, summaries, AutoFlow, export. Skills are manual." ;;
     playwright) printf '%s' "Playwright browser automation, component tests, traces (non-Adobe). Skills are manual." ;;
+    process-improvement-master) printf '%s' "Lean, Six Sigma, TPS, and industrial engineering for a repeating process. Skill is manual." ;;
     projects) printf '%s' "Project reference material (nyx). Skill is manual." ;;
     prompt-optimizer) printf '%s' "Author and optimize prompt text. Skill is manual." ;;
     pydantic-ai) printf '%s' "Pydantic AI typed Python agents. Skill is manual." ;;

@@ -99,6 +99,11 @@ PACK_BLURBS = {
         "Browser automation, component testing, and trace inspection outside Adobe.",
         "Mention for Playwright tests that are not Adobe App Builder E2E.",
     ),
+    "process-improvement-master": (
+        "Process improvement",
+        "Lean, Six Sigma, the Toyota Production System, and industrial engineering, with a bundled calculator.",
+        "Mention when cutting waste, defects, delay, or variation, or when running DMAIC, A3, kaizen, or a value-stream map.",
+    ),
     "projects": (
         "Project reference",
         "Character/project bibles — not capability skills.",
