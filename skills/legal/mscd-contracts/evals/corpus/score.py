@@ -65,33 +65,8 @@ def load_keys(root):
     return keys
 
 
-def header_footer_paras(path):
-    # Header and footer text, which the lint doesn't read; appended after the body so the lint's paragraph numbers still line up
-    if not path.lower().endswith('.docx'):
-        return []
-    import docx
-    from docx.oxml.ns import qn
-    out, seen = [], set()
-    for sec in docx.Document(path).sections:
-        for part, where in ((sec.header, 'header'), (sec.footer, 'footer'), (sec.first_page_header, 'header'), (sec.first_page_footer, 'footer')):
-            try:
-                el = part._element
-            except Exception:
-                continue
-            if id(el) in seen or part.is_linked_to_previous and out:
-                continue
-            seen.add(id(el))
-            for p_el in el.iter(qn('w:p')):
-                t = ''.join(x.text or '' for x in p_el.iter(qn('w:t')))
-                if t.strip():
-                    out.append({'idx': -1, 'text': t, 'where': where, 'fmt': {}})
-    return out
-
-
 def contract_text(path, collapse=True):
     paras, meta = L.read_paragraphs(path)
-    if not any(p.get('where') in ('header', 'footer') for p in paras):
-        paras = paras + header_footer_paras(path)  # older lint versions don't read them
     starts, pos, chunks = [], 0, []
     for p in paras:
         t = norm(p['text']) if collapse else raw(p['text'])
