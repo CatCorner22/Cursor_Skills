@@ -38,14 +38,6 @@ from collections import defaultdict, Counter, deque
 # SECTION 1: SHARED UTILITIES & BASE CLASSES
 # ============================================================================
 
-class PluginStatus(Enum):
-    NOT_RUN = "not_run"
-    RUNNING = "running"
-    SUCCESS = "success"
-    WARNING = "warning"
-    FAILED = "failed"
-    SKIPPED = "skipped"
-
 class ClaimType(Enum):
     EVENT = "event"
     STATISTIC = "statistic"
@@ -74,23 +66,6 @@ class CircuitState(Enum):
     CLOSED = "closed"
     OPEN = "open"
     HALF_OPEN = "half_open"
-
-class DiagnosisStep(Enum):
-    CHIEF_COMPLAINT = "chief_complaint"
-    HPI = "history_present_illness"
-    DIFFERENTIAL = "differential_diagnosis"
-    WORKUP = "workup_plan"
-    IMPRESSION = "clinical_impression"
-    PLAN = "treatment_plan"
-
-@dataclass
-class PluginResult:
-    success: bool
-    output: Any = None
-    metadata: Dict[str, Any] = field(default_factory=dict)
-    warnings: List[str] = field(default_factory=list)
-    errors: List[str] = field(default_factory=list)
-    execution_time_ms: float = 0.0
 
 @dataclass
 class FactualClaim:
@@ -122,15 +97,6 @@ class ThreatAlert:
     confidence: float
     evidence: str
     recommended_action: str = "WARN"
-
-@dataclass
-class SubTask:
-    task_id: str
-    description: str
-    complexity: str = "medium"
-    depends_on: List[str] = field(default_factory=list)
-    success_criteria: str = ""
-    estimated_tokens: int = 500
 
 @dataclass
 class ModelInstance:
@@ -172,16 +138,6 @@ class FeedbackEvent:
     adjustment: Optional[str] = None
 
 @dataclass
-class PersonaConfig:
-    name: str
-    formality: float = 0.5
-    technical_depth: float = 0.5
-    enthusiasm: float = 0.5
-    verbosity: float = 0.5
-    emoji_usage: float = 0.0
-    humor_level: float = 0.3
-
-@dataclass
 class ProfileEntry:
     plugin_id: str
     phase: int
@@ -191,23 +147,6 @@ class ProfileEntry:
     input_size: int = 0
     output_size: int = 0
     status: str = "success"
-
-@dataclass
-class ReasoningTrace:
-    step: int
-    strategy: str
-    description: str
-    duration_ms: float = 0.0
-    shortcut_taken: bool = False
-    shortcut_type: str = ""
-
-@dataclass
-class PluginROI:
-    plugin_id: str
-    quality_impact: float
-    latency_cost_ms: float
-    token_cost: int
-    roi_score: float = 0.0
 
 
 # ============================================================================
@@ -224,14 +163,10 @@ class BasePlugin(ABC):
 
     def __init__(self, config: Optional[Dict[str, Any]] = None):
         self.config = config or {}
-        self._execution_log: List[Dict] = []
 
     @abstractmethod
     def execute(self, context: Dict[str, Any]) -> Dict[str, Any]:
         raise NotImplementedError
-
-    def log(self, phase: str, data: Dict[str, Any]):
-        self._execution_log.append({"timestamp": time.time(), "phase": phase, "data": data})
 
     def _hash(self, data: Any) -> str:
         return hashlib.sha256(str(data).encode()).hexdigest()
